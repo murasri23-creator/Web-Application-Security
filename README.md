@@ -1,7 +1,7 @@
 # Web Application Security
 
 ## Module 03 – Intermediate
-**Duration:** 07/12/2026 – 11/12/2026
+
 
 ### 1. Web Application Fundamentals
 - How web applications work
